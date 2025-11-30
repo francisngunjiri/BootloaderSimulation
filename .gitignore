@@ -1,0 +1,86 @@
+# Build directories
+build/
+cmake_build/
+dist/
+out/
+
+# Compiled objects and libraries
+*.o
+*.a
+*.so
+*.dylib
+*.lib
+*.dll
+*.exe
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+.DS_Store
+*.user
+*.qbs
+
+# Executables
+BootloaderSim
+boot_engine
+examples_demo
+
+# Profiles and data files
+profiles/
+*.bin
+*.dat
+*.log
+
+# Boot state files
+boot_state_*
+*.state
+
+# Temporary files
+*.tmp
+*.temp
+*_temp
+temp_*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Backup files
+*.backup
+*.orig
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+.directory
+
+# Dependency files
+*.depend
+.depend
+
+# Debug symbols
+*.dSYM/
+*.su
+*.gch
+
+# Documentation build
+docs/_build/
+site/
+
+# Node modules (if any web tools are used)
+node_modules/
