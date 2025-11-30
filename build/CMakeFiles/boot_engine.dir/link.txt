@@ -1,0 +1,2 @@
+/usr/bin/ar qc libboot_engine.a CMakeFiles/boot_engine.dir/boot_engine.c.o
+/usr/bin/ranlib libboot_engine.a
